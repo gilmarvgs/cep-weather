@@ -132,3 +132,5 @@ Exemplo de uso:
 	```
 
 Nota: o parâmetro esperado é `cep` com 8 dígitos (ex.: 01001000). Não é necessário fornecer a WeatherAPI key — a chave é utilizada internamente pelo serviço.
+
+> Comentário: atualização de exemplo adicionada via script pelo usuário em 2026-06-17.
